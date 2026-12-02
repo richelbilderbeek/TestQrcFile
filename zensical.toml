@@ -2,7 +2,7 @@
 site_name = "TestQrcFile"
 site_url = "https://richelbilderbeek.github.io/TestQrcFile/"
 repo_url = "https://github.com/richelbilderbeek/TestQrcFile"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
